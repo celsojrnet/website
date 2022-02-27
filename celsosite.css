@@ -65,12 +65,12 @@ h3 {
 .name {
   -webkit-flex: 1 0 0;
   flex: 1 0 0;
-  color: gray;
+  color: #ffeb3b82;
   font-size: 6vw;
-	font-weight: bold;
-	font-family: 'Expletus Sans', cursive;
+	/* font-weight: bold; */
+	font-family: 'Allerta Stencil', sans-serif;
   float: left;
-  margin-top: 18%;
+  margin-top: 17.5%;
 	margin-left: 22%;
 	-webkit-transition: 1s linear 0s;
 	-moz-transition: 1s linear 0s;
@@ -83,10 +83,11 @@ h3 {
   -webkit-flex: 1 0 0;
   flex: 1 0 0;
   font-size: 6vw;
-  color: white;
+  color: #ffeb3b82;
 	font-family: 'Allerta Stencil', sans-serif;
   float: left;
   margin-top: 17.5%;
+  margin-left: 3%;
 }
 
 /*====================================*/
@@ -96,13 +97,14 @@ a {
     color: #595A5A;
     text-decoration: none;
     padding-left: 5px;
+    padding-right: 25px;
 }
 
 .fa {
     /*display: inline-block;*/
     font: normal normal normal 14px/1 FontAwesome;
     font-size: 3vw;
-    padding: 30%;
+    padding: 40%;
     text-rendering: auto;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -121,6 +123,7 @@ a {
    align-items: center;
    -webkit-justify-content: center;
    justify-content: center;
+   padding-top: 4%;
 }
 #socialM a:hover {
   color: #B2B724;
@@ -239,7 +242,7 @@ a {
   font-size: 1.2vw;
   font-family: 'Quicksand', sans-serif;
   display: block;
-  text-align: left;
+  text-align: justify;
   -webkit-flex-direction: row;
   flex-direction: row;
   -webkit-align-items: left;
