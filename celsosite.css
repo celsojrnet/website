@@ -207,8 +207,8 @@ a {
   display: block;
   margin-top: 37%;
   margin-left: 1%;
-  border-radius: 5px;
-  /*border-style: outset;*/
+  border-radius: 50%;
+  border-style: dotted;
   border-color: #607D8B;
   /*-webkit-filter: grayscale(1);
   filter: grayscale(80%);*/
