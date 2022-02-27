@@ -306,6 +306,13 @@ a {
     /* text-align: center; */
     margin-left: auto;
 }
+.skills1 > img {
+  height: 28vw;
+  width: auto;
+  display: block;
+  margin-bottom: 22%;
+  margin-left: 37%;
+}
 hr {
   width: 50vw;
 }
