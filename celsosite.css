@@ -612,3 +612,19 @@ footer {
   display: -webkit-flex;
   flex-flow: row;
 }
+#line, .em-rainbow-flag {
+  color: gray;
+  font-family: 'Quicksand', sans-serif;
+  font-size: .8vw;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+  margin-left: 4px;
+  padding: 0px;
+  display: flex;
+  display: -webkit-flex;
+  flex-flow: row;
+}
