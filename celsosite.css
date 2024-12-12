@@ -174,7 +174,7 @@ a {
   display: block;
   width: 100%;
   padding: 1vw;
-  margin-bottom: 5vw;
+  margin-bottom: 2vw;
   display: -webkit-flex;
   display: flex;
   /*flex-direction: column;
@@ -199,26 +199,34 @@ a {
   -webkit-box-flex: auto;
   -ms-flex: auto;
   flex: auto;
-  margin: .5vw;
+  /* margin: .5vw; */
 }
 .photo > img {
-  height: 30vw;
+  height: 22vw;
   width: auto;
-  display: block;
-  margin-top: 37%;
-  margin-left: 1%;
-  border-radius: 5px;
-  /*border-style: outset;*/
+  /* display: block; */
+  margin-top: 40%;
+  margin-left: 5%;
+  border-radius: 50%;
   border-color: #607D8B;
   /*-webkit-filter: grayscale(1);
   filter: grayscale(80%);*/
+}
+.photoD > img {
+  height: 18vw;
+  width: auto;
+  /* display: Flexbox; */
+  margin-top: 160%;
+  margin-left: -85%;
+  border-radius: 50%;
+  border-color: #607D8B;
 }
 
   /*bio section*/
 .bio {
   display: block;
   width: 50vw;
-  margin-top: 10vw;
+  margin-top: 5vw;
   margin-right: 15%;
   /*-webkit-flex-direction: row;
   flex-direction: row;
@@ -305,6 +313,13 @@ a {
     justify-content: center;
     /* text-align: center; */
     margin-left: auto;
+}
+.skills1 > img {
+  height: 28vw;
+  width: auto;
+  display: block;
+  margin-bottom: 22%;
+  margin-left: 37%;
 }
 hr {
   width: 50vw;
@@ -592,6 +607,22 @@ footer {
   -webkit-flex-direction: row;
   flex-direction: row;
   margin: 0px;
+  padding: 0px;
+  display: flex;
+  display: -webkit-flex;
+  flex-flow: row;
+}
+#line, .em-rainbow-flag {
+  color: gray;
+  font-family: 'Quicksand', sans-serif;
+  font-size: .8vw;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+  margin-left: 4px;
   padding: 0px;
   display: flex;
   display: -webkit-flex;
