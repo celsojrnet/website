@@ -174,7 +174,7 @@ a {
   display: block;
   width: 100%;
   padding: 1vw;
-  margin-bottom: 2vw;
+  margin-bottom: 3vw;
   display: -webkit-flex;
   display: flex;
   /*flex-direction: column;
@@ -279,22 +279,22 @@ a {
 
   /*skills section*/
 .skills {
-  display: block;
-  /* background-image: url("http://i.giphy.com/3oEduRygZtVxloohws.gif"); */
-  background-image:url("city.png");
-  /*-webkit-flex-direction: row;
-  flex-direction: row;
-  -webkit-justify-content: flex-end;
-  justify-content: flex-end;
-  border: red;
-  max-width: 33%;*/
+  display:block;
+  background-color: black;
+  /* background-image: url("Software tools and logos collection.png"); */
+  /* background-size: cover; */
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 55em;
+  margin: 0;
 }
 .titleSkills {
   color: white;
   font-size: 2vw;
   font-family: 'Italiana', serif;
-  margin-top: 2%;
-  margin-bottom: 1%;
+  margin-top: 1.5%;
+  margin-bottom: 0%;
   /*flex-direction: row;
   -webkit-align-items: center;
   align-items: center;
@@ -307,7 +307,6 @@ a {
     width: auto;
     display: block;
     /* margin: auto; */
-    /*display: block;*/
     /* -webkit-align-items: center;
     align-items: center; */
     -webkit-justify-content: center;
@@ -316,11 +315,12 @@ a {
     margin-left: auto;
 }
 .skills1 > img {
-  height: 28vw;
+  height: 35vw;
   width: auto;
   display: block;
-  margin-bottom: 22%;
-  margin-left: 37%;
+  margin-bottom: 20%;
+  margin-top: 3%;
+  margin-left: 23%;
 }
 hr {
   width: 50vw;
