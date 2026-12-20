@@ -170,7 +170,7 @@ header h3 {
   text-align: left;
 }
 
-.photo,
+/* .photo,
 .photoD {
   width: 100%;
   margin: 0;
@@ -188,7 +188,7 @@ header h3 {
   box-shadow: var(--shadow);
 }
 
-.photoD { display: none; }
+.photoD { display: none; } */
 
 .bio {
   width: 100%;
