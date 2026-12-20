@@ -95,7 +95,7 @@ header h3 {
   margin: 0;
   color: var(--accent);
   font-family: var(--font-name);
-  font-size: clamp(2.75rem, 9vw, 7rem);
+  font-size: clamp(2.75rem, 9vw, 5rem);
   line-height: 1;
   letter-spacing: 0.02em;
 }
