@@ -31,9 +31,10 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
 
     <!-- slider -->
-    <link rel="stylesheet" href="slider.css">
-    <script src="http://code.jquery.com/jquery-2.1.1.min.js"></script>
+    <!-- <link rel="stylesheet" href="celsosite.css">
+    <script src="http://code.jquery.com/jquery-2.1.1.min.js"></script> -->
     <script src="slider.js"></script>
+
 
     <!-- D3 -->
     <script src="https://d3js.org/d3.v3.min.js" charset="utf-8"></script>
@@ -93,31 +94,31 @@
             $(this).css({width:(100 / slide_count) + "%"});
             });
 
-            // Listen for click of prev button
-            $(".slider .prev").click(function() {
-            console.log("prev button clicked");
-            slide(slide_index - 1);
-            });
-
-            // Listen for click of next button
-            $(".slider .next").click(function() {
-            console.log("next button clicked");
-            slide(slide_index + 1);
-            });
-
-            function slide(new_slide_index) {
-
-            if(new_slide_index < 0 || new_slide_index >= slide_count) return;
-
-            var margin_left_pc = (new_slide_index * (-100)) + "%";
-
-            ul.animate({"margin-left": margin_left_pc}, 400, function() {
-
-            slide_index = new_slide_index
-
-            });
-
-            }
+            // // Listen for click of prev button
+            // $(".slider .prev").click(function() {
+            // console.log("prev button clicked");
+            // slide(slide_index - 1);
+            // });
+            //
+            // // Listen for click of next button
+            // $(".slider .next").click(function() {
+            // console.log("next button clicked");
+            // slide(slide_index + 1);
+            // });
+            //
+            // function slide(new_slide_index) {
+            //
+            // if(new_slide_index < 0 || new_slide_index >= slide_count) return;
+            //
+            // var margin_left_pc = (new_slide_index * (-100)) + "%";
+            //
+            // ul.animate({"margin-left": margin_left_pc}, 400, function() {
+            //
+            // slide_index = new_slide_index
+            //
+            // });
+            //
+            // }
 
             });
 
@@ -318,54 +319,56 @@
               <!-- section 3 -->
         <div id="testimonials">
                 <!-- section 3 title -->
-                <div class="titleTest"><b>TESTIMONIALS</b></div>
+                <h2 class="titleTest">WHAT COLLEAGUES SAY</h2>
                   <!-- section 3 slider -->
                   <div class="container">
                       <div class="slider">
                           <ul>
                               <li>
-                                <img src="IMG_5667.png" />
-                                <div class="content">- hover over either side of the image -</div>
+                                <img src="IMG_5667.png" alt="Testimonial slide 1">
+                                <div class="content">- Use the arrows to browse -</div>
                               </li>
                               <li>
-                                <img src="IMG_5668.png" />
+                                <img src="IMG_5668.png" alt="Testimonial slide 2" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_5669.png" />
+                                <img src="IMG_5669.png" alt="Testimonial slide 3" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_5670.png" />
+                                <img src="IMG_5670.png" alt="Testimonial slide 4" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_5672.png" />
+                                <img src="IMG_5672.png" alt="Testimonial slide 5" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_5674.png" />
+                                <img src="IMG_5674.png" alt="Testimonial slide 6" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_5675.png" />
+                                <img src="IMG_5675.png" alt="Testimonial slide 7" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_6284.png" />
+                                <img src="IMG_6284.png" alt="Testimonial slide 8" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_6285.png" />
+                                <img src="IMG_6285.png" alt="Testimonial slide 9" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_6286.png" />
+                                <img src="IMG_6286.png" alt="Testimonial slide 10" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_6287.png" />
+                                <img src="IMG_6287.png" alt="Testimonial slide 11" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_6288.png" />
+                                <img src="IMG_6288.png" alt="Testimonial slide 12" loading="lazy"/>
                               </li>
                               <li>
-                                <img src="IMG_6289.png" />
+                                <img src="IMG_6289.png" alt="Testimonial slide 13" loading="lazy"/>
                               </li>
                           </ul>
-                            <button class="prev">prev</button>
-                            <button class="next">next</button>
+
+                          <button class="prev" type="button" aria-label="Previous slide">‹</button>
+                            <button class="next" type="button" aria-label="Next slide">›</button>
+
                         </div>
 
                   </div>

@@ -362,6 +362,7 @@ ul { list-style: lower-roman; }
   height: 100%;
   margin: 0;
   padding: 0;
+  gap: 0;
   list-style: none;
   will-change: transform;
 }
@@ -407,6 +408,11 @@ ul { list-style: lower-roman; }
   transition: opacity 180ms ease, background-color 180ms ease, transform 180ms ease;
 }
 
+.slider button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
 .slider button.prev { left: 0.85rem; }
 .slider button.next { right: 0.85rem; }
 
@@ -432,9 +438,9 @@ ul { list-style: lower-roman; }
   height: auto;
   padding: 2.5rem 1.25rem 1rem;
   background: linear-gradient(to top, rgba(5, 6, 7, 0.88), rgba(5, 6, 7, 0));
-  color: #fff;
+  color: yellow;
   font-family: var(--font-accent);
-  font-size: clamp(0.9rem, 1.5vw, 1.05rem);
+  font-size: clamp(0.9rem, 1.5vw, 2.0rem);
   line-height: 1.5;
   text-align: center;
   pointer-events: none;
