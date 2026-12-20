@@ -246,7 +246,7 @@ header h3 {
   margin: 0 auto 2rem;
   color: #fff;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
   text-align: center;
 }
 
@@ -331,7 +331,7 @@ ul { list-style: lower-roman; }
   margin: 0 auto 2rem;
   color: #fff;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
   text-align: center;
 }
 
@@ -474,7 +474,7 @@ footer {
 .footerTitle {
   color: var(--ink);
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
 }
 
 .email,
