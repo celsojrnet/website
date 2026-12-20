@@ -80,19 +80,19 @@
         });
       });
 
-        // slider effect
-        $(function() {
-
-          var ul = $(".slider ul");
-            var slide_count = ul.children().length;
-            var slide_width_pc = 100.0 / slide_count;
-            var slide_index = 0;
-
-            ul.find("li").each(function(indx) {
-            var left_percent = (slide_width_pc * indx) + "%";
-            $(this).css({"left":left_percent});
-            $(this).css({width:(100 / slide_count) + "%"});
-            });
+        // // slider effect
+        // $(function() {
+        //
+        //   var ul = $(".slider ul");
+        //     var slide_count = ul.children().length;
+        //     var slide_width_pc = 100.0 / slide_count;
+        //     var slide_index = 0;
+        //
+        //     ul.find("li").each(function(indx) {
+        //     var left_percent = (slide_width_pc * indx) + "%";
+        //     $(this).css({"left":left_percent});
+        //     $(this).css({width:(100 / slide_count) + "%"});
+        //     });
 
             // // Listen for click of prev button
             // $(".slider .prev").click(function() {
