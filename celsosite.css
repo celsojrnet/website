@@ -95,7 +95,7 @@ header h3 {
   margin: 0;
   color: var(--accent);
   font-family: var(--font-name);
-  font-size: clamp(2.75rem, 9vw, 5rem);
+  font-size: clamp(2.75rem, 9vw, 7rem);
   line-height: 1;
   letter-spacing: 0.02em;
 }
@@ -700,5 +700,93 @@ footer {
     width: 1.5rem;
     height: 1.5rem;
     font-size: 1.5rem;
+  }
+}
+
+
+/* About/page 2: explicit grid placement prevents the photo and bio
+   from swapping columns or being clipped by automatic grid placement. */
+#about {
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  grid-template-areas:
+    "about-heading about-heading"
+    "about-photo about-bio";
+  align-items: center;
+  justify-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+#about > .about1 {
+  grid-area: about-heading;
+  width: 100%;
+  text-align: center;
+}
+
+#about > .photo,
+#about > .photoD {
+  grid-area: about-photo;
+  display: block;
+  width: 100%;
+  justify-self: center;
+}
+
+#about > .photo > img,
+#about > .photoD > img {
+  width: min(100%, 360px);
+  margin-inline: auto;
+}
+
+#about > .bio {
+  grid-area: about-bio;
+  width: 100%;
+  max-width: 62ch;
+  min-width: 0;
+  margin: 0;
+  justify-self: stretch;
+  overflow-wrap: break-word;
+  text-align: left;
+}
+
+#about > .bio > p,
+#about > .bio > q,
+#about > .bio > .titleBio,
+#about > .author {
+  max-width: 100%;
+}
+
+@media (max-width: 820px) {
+  #about {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "about-heading"
+      "about-photo"
+      "about-bio";
+    justify-items: center;
+  }
+
+  #about > .bio {
+    max-width: 62ch;
+    margin-inline: auto;
+    justify-self: center;
+  }
+
+  #about > .about1,
+  #about > .bio,
+  #about > .bio > p,
+  #about > .bio > q,
+  #about > .author {
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  #about > .photo > img,
+  #about > .photoD > img {
+    width: min(78vw, 300px);
+  }
+
+  #about > .bio {
+    max-width: 100%;
+    padding-inline: 0.25rem;
   }
 }
