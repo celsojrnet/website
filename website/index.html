@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>celsosite</title>
+
+    <link rel="stylesheet" href="celsosite.css" media="screen" title="text/css">
+    <link rel="stylesheet" href="celsosite.css" media="screen and (max-width:640px)">
+
+
+    <!-- fontcdn.org -->
+
+    <link href='https://fonts.googleapis.com/css?family=Italiana' rel='stylesheet' type='text/css'>
+
+    <link href='https://fonts.googleapis.com/css?family=Poiret+One' rel='stylesheet' type='text/css'>
+
+    <link href='https://fonts.googleapis.com/css?family=Allerta+Stencil' rel='stylesheet' type='text/css'>
+
+    <link href='https://fonts.googleapis.com/css?family=Expletus+Sans' rel='stylesheet' type='text/css'>
+
+    <link href='https://fonts.googleapis.com/css?family=Quicksand' rel='stylesheet' type='text/css'>
+
+    <link href="https://afeld.github.io/emoji-css/emoji.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+
+    <!-- jquery cdn -->
+    <script src="http://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
+
+    <!-- slider -->
+    <link rel="stylesheet" href="slider.css">
+    <script src="http://code.jquery.com/jquery-2.1.1.min.js"></script>
+    <script src="slider.js"></script>
+
+    <!-- D3 -->
+    <script src="https://d3js.org/d3.v3.min.js" charset="utf-8"></script>
+
+    <!-- Google Analytics -->
+    <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-78457568-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+    <script>
+
+      // name effect
+      $(function () {
+        $('.name').hide().fadeIn();
+        var $title = $('#title');
+        $title.hide().each(function(index) {
+          $(this).delay(900 * index).fadeIn(900);
+        });
+      });
+
+
+      // scroll-down effect
+      $(document).ready(function(){
+        $('a[href^="#about"]').on('click',function (e) {
+          e.preventDefault();
+
+          var target = this.hash;
+          var $target = $(target);
+
+          $('html, body').stop().animate({
+            'scrollTop': $target.offset().top
+            }, 900, 'swing', function () {
+            window.location.hash = target;
+          });
+        });
+      });
+
+        // slider effect
+        $(function() {
+
+          var ul = $(".slider ul");
+            var slide_count = ul.children().length;
+            var slide_width_pc = 100.0 / slide_count;
+            var slide_index = 0;
+
+            ul.find("li").each(function(indx) {
+            var left_percent = (slide_width_pc * indx) + "%";
+            $(this).css({"left":left_percent});
+            $(this).css({width:(100 / slide_count) + "%"});
+            });
+
+            // Listen for click of prev button
+            $(".slider .prev").click(function() {
+            console.log("prev button clicked");
+            slide(slide_index - 1);
+            });
+
+            // Listen for click of next button
+            $(".slider .next").click(function() {
+            console.log("next button clicked");
+            slide(slide_index + 1);
+            });
+
+            function slide(new_slide_index) {
+
+            if(new_slide_index < 0 || new_slide_index >= slide_count) return;
+
+            var margin_left_pc = (new_slide_index * (-100)) + "%";
+
+            ul.animate({"margin-left": margin_left_pc}, 400, function() {
+
+            slide_index = new_slide_index
+
+            });
+
+            }
+
+            });
+
+            // scroll-up to social media
+              $(document).ready(function(){
+              $('a[href^="#title"]').on('click',function (e) {
+              e.preventDefault();
+
+              var target = this.hash;
+              var $target = $(target);
+
+              $('html, body').stop().animate({
+                  'scrollTop': $target.offset().top
+              }, 900, 'swing', function () {
+                  window.location.hash = target;
+              });
+              });
+              });
+
+    </script>
+
+  </head>
+
+  <body>
+
+    <header>
+      <!-- greeting -->
+      <script src="add-content.js"></script>
+
+      <!-- title-name -->
+      <div id="title">
+          <div class="name">CELSO</div>
+          <div class="lastN">RODRIGUES JR</div>
+        </div>
+
+        <!-- social media  -->
+        <div id="socialM">
+          <a href="https://twitter.com/celsojrnet" target="_blank"><i class="fa fa-twitter"></i></a>
+
+          <a href="https://www.linkedin.com/in/celsojrnet" target="_blank"><i class="fa fa-linkedin"></i></a>
+
+          <!-- <a href="https://www.facebook.com/celsojrnet" target="_blank"><i class="fa fa-facebook"></i></a> -->
+
+          <a href="https://github.com/celsojrnet" target="_blank"><i class="fa fa-github-alt"></i></a>
+
+          <!-- <a href="https://plus.google.com/u/0/106990512925910437134" target="_blank"><i class="fa fa-google-plus" aria-hidden="true"></i></a> -->
+
+          <!-- <a href="https://angel.co/celsojrnet?public_profile=1" target="_blank"><i class="fa fa-angellist" aria-hidden="true"></i></a> -->
+
+        </div>
+
+     <!-- scroll down -->
+     <div class="scroll-down">
+       <a href="#about"><i class="fa fa-angle-double-down"></i></a>
+     </div>
+
+     </header>
+
+     <div id="main">
+
+        <!-- section 1 -->
+       <div id="about">
+                <!-- section 1 title -->
+          <div class="about1">
+              <!-- FRONT END DEV -->
+          </div>
+                  <!-- section 1 photo -->
+             <div class="photo">
+                <img src="IMG_1548.jpg" height="230" width="340">
+             </div>
+
+             <div class="photoD">
+               <img src="Dime.jpg" height="210" width="360">
+             </div>
+
+                    <!-- section 1 bio -->
+              <div class="bio">
+                <div class="titleBio"><b>ABOUT</b></div>
+                  <hr>
+                  <p>
+                    Business Operations leader with over 15 years of experience optimizing processes, driving efficiency, and fostering organizational growth. Proven track record in streamlining operations, leading cross-functional projects, and delivering strategic solutions to enhance business performance. Passionate about leveraging data-driven insights and collaborative leadership to achieve sustainable success. Celso is actively expanding his social media network by engaging, sharing content and participating in professional meetups and conferences around the world. Three key values of Celso:
+                  </p>
+                  <p>
+                    <b>ANIMAL WELFARE</b> - My passion lies in adopting animals, safeguarding them, and enacting policies for their healthy living. The way we care for animals profoundly impacts their welfare. It's our obligation to treat every animal with the kindness, respect, and care they deserve.<br></p>
+
+                    <p><b>ENVIRONMENT & SUSTAINABILITY</b>  - To protect our environment, we must foremost educate ourselves about how our actions can impact the Planet and its ecosystem. We depend directly or indirectly on our natural surrounding for our survival and well-being. I firmly believe that promoting sustainability means building and preserving conditions that foster a harmonious coexistence of humans and nature.</br></p>
+
+                  <p><b>KINDNESS</b> - A modest yet genuine act of kindness can illuminate someone's day, possibly even making a lasting positive impression in their lives.</p>
+
+                    <hr>
+                    <p><q><i>The greatest value of a picture is when it forces us to notice what we never expected to see.</i></q></p>
+                    <div class="author">- John Tukey</div>
+                    <hr>
+
+                  </div>
+              </div>
+                      <!-- section 1 skills -->
+              <div class="skills">
+                  <div class="titleSkills"><b>TOOLS + SKILLS</b></div>
+                      <!-- section 1 image skills -->
+                      <div class="skills1">
+                        <img src="Software tools and logos collection.png" />
+                      </div>
+
+              </div>
+        </div>
+
+              <!-- section 2 -->
+        <!-- <div id="portfolio"> -->
+                <!-- section 2 title -->
+                <!-- <div class="titlePTF"><b>PROJECT CASE STUDIES</b></div> -->
+
+                <!-- section 2 front-end projects -->
+                  <!-- <div class="button">
+                  <a class="text" href="https://celsojrnet.github.io/puppycat/" target="_blank">FRONT-END - Case Study I
+                  <i><q><u>Web Application - Animal Rescue Cause</u></q></i>
+                  </a>
+                  <br>
+                  For this project, I was tasked to develop a <b>non-profit web platform</b> where feline lovers would be able to connect amongst each other, to rescue or adopt feral cats in areas that are facing this issue, but also to support their local community animal shelters. As someone who has rescued a few kittens from my very own backyard, I compassionately related myself to this critical problem.</br>
+                  <br>
+                  According to<a href="http://www.aspca.org/animal-homelessness/shelter-intake-and-surrender" target="_blank"><u>ASPCA</u></a>, animal homelessness is one of the largest challenges facing animal welfare organizations in the US. Every year, approximately 6.5 million companion animals (dogs & cats) arrive at one of the community animal shelters nationwide - of the cats entering shelters, approximately 50% are adopted and 27% are euthanized.
+                  Currently, no government institution or animal organization is responsible for tabulating national statistics for the animal protection movement. *<i>These are national estimates; the figures may vary from state to state.</i>
+                  </br>
+                  <br>
+                  I coded using JQuery for animation effects such as scrollDown, scrollUp, delay function, Flexbox CSS Style which allows you to define the layout of a component's children and its auto resizing axis function to fit all screen types, also used Emoji.css for icon graphics.
+                  </div> -->
+
+                  <!-- <div class="button">
+                  <a class="text" href="https://gomockingbird.com/mockingbird/#cjjp3j5/0RGXLg" target="_blank">FRONT-END - Case Study II
+                  <i><q><u>App Wireframing - UX Research</u></q></i>
+                  </a>
+                  <br>
+                  Part I of <i>GymBuddy</i>, was to create a wireframe concept model (<i>flowchart > home page > sign up > profile page</i>) in order to obtain a clear vision of the App's structure - also conducted several user research analysis (in-person and phone interviews, online survey, as well as A/B testing) to better understand the user journey and behavior, but also to strategically analyze the following tasks:
+                </br>
+                  <ul>
+                    <li>Feasibility - on the details to make the App unique from its competitors.</li>
+                    <li>Desirability - to what users need, expect and their struggle points.</li>
+                    <li>Viability - financially and to why the App needed to exist in the universe.</li>
+                  </ul>
+
+                  </div> -->
+
+                  <!-- <div class="button">
+                  <a class="text" href="https://celsojrnet.github.io/fewd/gymbuddy.html" target="_blank">FRONT-END - Case Study III
+                  <i><q><u>App Prototyping - UI</u></q></i>
+                  </a>
+                  <br>
+                  Part II of <i>GymBuddy</i>, a mockup App (first ideation prototype) that allows users to search for a <i>GymBuddy</i> with similar fitness goals to workout with. Once the desired zipcode location is provided, the App's database will query in the available health clubs to choose from - the user then, will sign up and complete the profile page for a full access to all the features, view other profiles and contact his/hers new <i>GymBuddy</i>.</br>
+                  <br>
+                  For the User Interface (UI), I coded using JavaScript and JQuery for page notifications, pin-drop animation, map setup options, functions and to link the gym-array with 'mapsEventListener' - also implemented Google Maps API for gym locations and CSS to style the HTML pages.
+                </br>
+                  </div> -->
+
+                <!-- section 2 data analysis projects -->
+                <!-- <div id="dac"> -->
+
+                  <!-- <div class="button">
+                  <a class="text" href="https://onedrive.live.com/redir?page=view&resid=3BC36521E354163F!147&authkey=!AJ_ISk6ZdylJosY" target="_blank">DATA ANALYSIS - Case Study I
+                      <i><q><u>Crafting a Policy to Combat Poverty</u></q></i>
+                    </a>
+                      <br>
+                      For this project, I worked with data from the CIA World Factbook, containing economic, geographic and population information for 190 places on earth. The report was requested by the Director of the United Nations Development Programme (UNDP) for Africa - UNDP assists in poverty reduction, policy change, access to resources and crisis prevention in countries in need of those services.</br>
+                      <br>
+                      The Director was interested in understanding the distribuition of the per capita gross domestic product (GDP) for countries in Africa to determine how many nations (and which ones) were most in need of resources. The World Factbook GDP metric includes <i>Purchasing Power Parity</i>, which accounts for the difference in cost of living in different countries - this allowed me to more accurately compare between countries.</br>
+
+                    </div> -->
+
+                  <!-- <div class="button">
+                  <a class="text" href="https://onedrive.live.com/redir?page=view&resid=3BC36521E354163F!149&authkey=!AA9XHLgJr81zPHU" target="_blank">DATA ANALYSIS - Case Study II
+                    <i><q><u>Analyzing Customer Returns</u></q></i>
+                  </a>
+                    <br>
+                    In this project, I was tasked to advise a large online retailer on its return policy. At the time,  they did not have a strict return policy and the key element was to formulate a return policy based on customers segments - this Superstore wanted to know which segment of its customer base had the biggest impact on the the retailer's business.</br>
+                    <br>
+                    The first task was to learn about the Superstore's database related to customers, products, orders and returns. My second task was to combine those tables to figure out which orders were eventually returned. Using SQL editor tools, I was able to find, retrieve and analyze the data.</br>
+
+                  </div> -->
+
+                  <!-- <div class="button">
+                  <a class="text" href="https://1drv.ms/x/s!Aj8WVOMhZcM7gTK9sIZN23PlbJ3O" target="_blank">DATA ANALYSIS - Case Study III
+                    <i><q><u>Understanding Distribution of Sales</u></q></i>
+                    </a>
+                    <br>
+                    For this project, I was acting as the Growth Manager Analyst of Staples in Canada, looking for new markets for different Staples products but also was interested in which provinces I was having the most succes. One of my biggest distributors had given me access to their database - allowing me to use it as a representative sample of sales across the  Canadian regions.</br>
+                    <br>
+                    However, with so many different points of data across a variety of areas, how could I gain insight on sales of individual products across each province?
+                    Using Excel's pivot table function, I was able to solve the following:
+                    </br>
+                      <ul>
+                        <li>Which provinces were the largest consumers of Staples products, based on my distributor's data?</li>
+                        <li>Which individual Staples products were popular in the province with the highest sales?</li>
+                        <li>Which province had the highest and lowest profit in Canada?</li>
+                      </ul>
+                  </div> -->
+
+        <!-- </div> -->
+
+              <!-- section 3 -->
+        <div id="testimonials">
+                <!-- section 3 title -->
+                <div class="titleTest"><b>TESTIMONIALS</b></div>
+                  <!-- section 3 slider -->
+                  <div class="container">
+                      <div class="slider">
+                          <ul>
+                              <li>
+                                <img src="IMG_5667.png" />
+                                <div class="content">- hover over either side of the image -</div>
+                              </li>
+                              <li>
+                                <img src="IMG_5668.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_5669.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_5670.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_5672.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_5674.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_5675.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_6284.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_6285.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_6286.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_6287.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_6288.png" />
+                              </li>
+                              <li>
+                                <img src="IMG_6289.png" />
+                              </li>
+                          </ul>
+                            <button class="prev">prev</button>
+                            <button class="next">next</button>
+                        </div>
+
+                  </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+      <!-- footer title -->
+      <div class="footerTitle"><b>LET'S CONNECT!</b></div>
+          <div class="email">
+            <a href="mailto:celsojrnet78@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i> Celso</a>
+          </div>
+
+            <!-- scroll up -->
+              <div class="note">
+                <a href="#title"><i class="fa fa-users" aria-hidden="true"></i> Social Media</a>
+              </div>
+
+    </footer>
+
+      <hr id="footer">
+      <div id="line">
+          <i class="fa fa-copyright"></i> 2026 - Celso Rodrigues Jr <i class="em em-rainbow-flag" aria-role="presentation" aria-label=""></i>
+        </div>
+  </body>
+</html>
